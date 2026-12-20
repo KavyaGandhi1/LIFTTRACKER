@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Lift Tracker</string>
+    <string name="widget_desc">Gauge for your best lift, with progress for all three</string>
+</resources>
