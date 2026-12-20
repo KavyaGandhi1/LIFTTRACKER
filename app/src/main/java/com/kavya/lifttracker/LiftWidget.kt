@@ -61,7 +61,7 @@ private fun WidgetContent(main: LiftSnap, others: List<LiftSnap>, gauge: Bitmap)
             .background(ColorProvider(Color(0xFF1C1C1E)))
             .cornerRadius(24.dp)
             .padding(12.dp)
-            .clickable(actionStartActivity<MainActivity>()),
+            .clickable(actionStartActivity(MainActivity::class.java)),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Image(
